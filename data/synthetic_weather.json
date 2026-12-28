@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "synthetic": true,
+  "destinations": [
+    {
+      "key": "denver_home",
+      "destination": "Denver",
+      "season": "home",
+      "context": "home",
+      "description": "Denver, CO Home Workweek (Cold Winter)",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 46, "low_f": 24, "condition": "Clear & Crisp", "precipitation_chance_pct": 10},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 49, "low_f": 27, "condition": "Partly Cloudy", "precipitation_chance_pct": 15},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 56, "low_f": 31, "condition": "Sunny & Mild", "precipitation_chance_pct": 5},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 42, "low_f": 22, "condition": "Breezy & Cold", "precipitation_chance_pct": 25},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 39, "low_f": 19, "condition": "Light Snow Flurries", "precipitation_chance_pct": 40}
+      ]
+    },
+    {
+      "key": "new_york_winter",
+      "destination": "New York",
+      "season": "winter",
+      "context": "work_trip",
+      "description": "New York, NY Winter Work Trip",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 38, "low_f": 28, "condition": "Overcast & Windy", "precipitation_chance_pct": 20},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 35, "low_f": 25, "condition": "Brisk & Clear", "precipitation_chance_pct": 10},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 41, "low_f": 30, "condition": "Light Rain / Sleet", "precipitation_chance_pct": 55},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 33, "low_f": 22, "condition": "Cold & Dry", "precipitation_chance_pct": 10},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 39, "low_f": 27, "condition": "Partly Cloudy", "precipitation_chance_pct": 15}
+      ]
+    },
+    {
+      "key": "new_york_spring",
+      "destination": "New York",
+      "season": "spring",
+      "context": "work_trip",
+      "description": "New York, NY Spring Work Trip",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 60, "low_f": 48, "condition": "Cool & Clear", "precipitation_chance_pct": 10},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 64, "low_f": 51, "condition": "Sunny & Breezy", "precipitation_chance_pct": 15},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 68, "low_f": 53, "condition": "Partly Cloudy", "precipitation_chance_pct": 20},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 62, "low_f": 49, "condition": "Passing Showers", "precipitation_chance_pct": 45},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 66, "low_f": 52, "condition": "Sunny & Pleasant", "precipitation_chance_pct": 5}
+      ]
+    },
+    {
+      "key": "san_jose_work",
+      "destination": "San Jose",
+      "season": "work",
+      "context": "work_trip",
+      "description": "San Jose, CA Work Trip",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 64, "low_f": 49, "condition": "Sunny & Crisp", "precipitation_chance_pct": 5},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 68, "low_f": 51, "condition": "Clear Skies", "precipitation_chance_pct": 0},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 62, "low_f": 48, "condition": "Morning Marine Layer", "precipitation_chance_pct": 15},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 70, "low_f": 53, "condition": "Mild & Sunny", "precipitation_chance_pct": 0},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 63, "low_f": 47, "condition": "Partly Cloudy", "precipitation_chance_pct": 10}
+      ]
+    },
+    {
+      "key": "lisbon_summer_leisure",
+      "destination": "Lisbon",
+      "season": "summer",
+      "context": "leisure_trip",
+      "description": "Lisbon, Portugal Summer Leisure Trip",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 81, "low_f": 64, "condition": "Sunny & Warm", "precipitation_chance_pct": 0},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 84, "low_f": 66, "condition": "Bright & Breezy", "precipitation_chance_pct": 0},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 79, "low_f": 63, "condition": "Clear Atlantic Breeze", "precipitation_chance_pct": 5},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 86, "low_f": 68, "condition": "Hot & Sunny", "precipitation_chance_pct": 0},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 80, "low_f": 64, "condition": "Sunny & Dry", "precipitation_chance_pct": 5}
+      ]
+    },
+    {
+      "key": "mexico_city_warm_leisure",
+      "destination": "Mexico City",
+      "season": "warm",
+      "context": "leisure_trip",
+      "description": "Mexico City, MX Warm Leisure Trip",
+      "days": [
+        {"day_name": "Monday", "date": "2026-12-28", "high_f": 76, "low_f": 54, "condition": "Sunny & Warm", "precipitation_chance_pct": 10},
+        {"day_name": "Tuesday", "date": "2026-12-29", "high_f": 74, "low_f": 53, "condition": "Partly Cloudy", "precipitation_chance_pct": 15},
+        {"day_name": "Wednesday", "date": "2026-12-30", "high_f": 78, "low_f": 55, "condition": "Warm Afternoon", "precipitation_chance_pct": 10},
+        {"day_name": "Thursday", "date": "2026-12-31", "high_f": 72, "low_f": 52, "condition": "Mild & Clear", "precipitation_chance_pct": 5},
+        {"day_name": "Friday", "date": "2027-01-01", "high_f": 77, "low_f": 54, "condition": "Sunny & Breezy", "precipitation_chance_pct": 10}
+      ]
+    }
+  ]
+}
